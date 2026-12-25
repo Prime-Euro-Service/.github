@@ -38,12 +38,11 @@ Our educational materials are original summaries and research, not replacements 
 | | |
 | --- | --- |
 | **Company** | Prime Euro Service LLC |
-| **Planned service location** | 12911 Cerise Ave, Hawthorne, CA 90250 |
 | **Phone** | (323) 553-5999 |
 | **Website** | [primeeuroservice.com](https://primeeuroservice.com/) |
-| **Region** | Greater Los Angeles, California |
+| **Service area** | Hawthorne and Greater Los Angeles, California |
 
-Please contact the company to confirm opening status and service availability.
+Please contact the company for service availability.
 
 ---
 
