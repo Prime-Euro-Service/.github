@@ -24,7 +24,7 @@ Our technical knowledge project is designed to explain automotive problems clear
 
 ## Technical knowledge
 
-[Browse the published automotive knowledge base — 12 technical articles](https://github.com/Prime-Euro-Service/automotive-knowledge-base#published-technical-articles)
+[Browse the published automotive knowledge base — 28 articles and guides](https://github.com/Prime-Euro-Service/automotive-knowledge-base#published-technical-articles)
 
 - European vehicle maintenance and troubleshooting
 - Collision damage inspection and repair planning
