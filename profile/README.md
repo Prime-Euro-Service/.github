@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://primeeuroservice.com/">
-  <img src="https://raw.githubusercontent.com/Prime-Euro-Service/.github/main/profile/assets/prime-euro-service-logo.webp" alt="Prime Euro Service — Auto Repair and Collision" width="550">
+  <img src="https://github.com/Prime-Euro-Service/.github/blob/main/profile/assets/prime-euro-service-logo.webp?raw=true" alt="Prime Euro Service — Auto Repair and Collision" width="550">
 </a>
 
 # Prime Euro Service
